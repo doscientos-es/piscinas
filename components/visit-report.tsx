@@ -308,7 +308,7 @@ export function VisitReport({
             </div>
             <AutocompleteCombobox
               className="product-combobox"
-              label="Afegeix un producte"
+              label="Añadir un producto"
               description={
                 availableProducts.length
                   ? 'Busca por nombre o referencia y selecciónalo para añadirlo.'

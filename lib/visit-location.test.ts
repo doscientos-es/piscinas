@@ -12,9 +12,9 @@ describe('getVisitMapUrls', () => {
   })
 
   it('falls back to the address when coordinates are unavailable', () => {
-    expect(getVisitMapUrls({ installationName: 'Piscina comunitària', address: 'Plaça Nova 4' }))
+  expect(getVisitMapUrls({ installationName: 'Piscina comunitaria', address: 'Plaza Nueva 4' }))
       .toMatchObject({
-        directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Pla%C3%A7a%20Nova%204',
+        directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=Plaza%20Nueva%204',
       })
   })
 

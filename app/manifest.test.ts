@@ -8,7 +8,7 @@ describe('PWA manifest', () => {
 
     expect(result).toMatchObject({
       name: 'Gestión de piscinas',
-      short_name: 'Piscines',
+      short_name: 'Piscinas',
       start_url: '/',
       scope: '/',
       display: 'standalone',

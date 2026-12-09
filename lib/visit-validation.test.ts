@@ -5,19 +5,19 @@ import { validateVisitCompletion } from './visit-validation'
 const products = [{ id: 'cloro', stockQuantity: 10 }]
 
 describe('validateVisitCompletion', () => {
-  it('requereix una descripció de la intervenció', () => {
+  it('requiere una descripción de la intervención', () => {
     expect(validateVisitCompletion('  ', [], products)).toBe(
-      "Descriu la feina realitzada abans de tancar l'informe.",
+    'Describe el trabajo realizado antes de cerrar el informe.',
     )
   })
 
-  it('impedeix registrar més producte del disponible', () => {
+  it('impide registrar más producto del disponible', () => {
     expect(
       validateVisitCompletion('Neteja', [{ productId: 'cloro', quantity: 12 }], products),
-    ).toBe('La quantitat indicada supera les existències disponibles.')
+  ).toBe('La cantidad indicada supera las existencias disponibles.')
   })
 
-  it('accepta un informe sense consum quan la descripció és vàlida', () => {
+  it('acepta un informe sin consumo cuando la descripción es válida', () => {
     expect(validateVisitCompletion('Neteja de cistells', [], products)).toBeNull()
   })
 })

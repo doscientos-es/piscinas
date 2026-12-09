@@ -145,7 +145,7 @@ describe('work history', () => {
     expect(normalizeWorkPlanningNotes('   ')).toBeNull()
   })
 
-  it('preselecciona el día pulsado al programar una nueva feina', () => {
+  it('preselecciona el día pulsado al programar un nuevo trabajo', () => {
     expect(getDefaultScheduledFor(new Date(2026, 7, 12, 16, 30))).toBe('2026-08-12T09:00')
   })
 

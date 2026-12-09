@@ -3,24 +3,24 @@ import { describe, expect, it } from 'vitest'
 import { getAgendaVisitAction } from './agenda-access'
 
 describe('getAgendaVisitAction', () => {
-  it('permet als tècnics iniciar o continuar les seves feines', () => {
+  it('permite a los técnicos iniciar o continuar sus trabajos', () => {
     expect(getAgendaVisitAction('scheduled', false)).toEqual({
-      label: 'Inicia',
+      label: 'Iniciar',
       isInteractive: true,
     })
     expect(getAgendaVisitAction('in_progress', false)).toEqual({
-      label: 'Continua',
+      label: 'Continuar',
       isInteractive: true,
     })
   })
 
-  it('permet a administració consultar els informes tancats sense operar la visita', () => {
+  it('permite a administración consultar los informes cerrados sin operar la visita', () => {
     expect(getAgendaVisitAction('scheduled', true)).toEqual({
       label: 'Programada',
       isInteractive: false,
     })
     expect(getAgendaVisitAction('completed', true)).toEqual({
-      label: 'Veure',
+      label: 'Ver',
       isInteractive: true,
     })
   })

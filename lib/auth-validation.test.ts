@@ -3,16 +3,16 @@ import { describe, expect, it } from 'vitest'
 import { validateAuthInput } from './auth-validation'
 
 describe('validateAuthInput', () => {
-  it('requereix una adreça electrònica vàlida', () => {
+  it('requiere una dirección de correo electrónico válida', () => {
     expect(
       validateAuthInput({
         email: 'no-es-un-correu',
         password: 'segura123',
       }),
-    ).toBe('Introdueix una adreça electrònica vàlida.')
+  ).toBe('Introduce una dirección de correo electrónico válida.')
   })
 
-  it('accepta credencials vàlides per iniciar sessió', () => {
+  it('acepta credenciales válidas para iniciar sesión', () => {
     expect(
       validateAuthInput({
         email: 'operaciones@concepteblau.cat',

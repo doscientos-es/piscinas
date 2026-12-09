@@ -2149,7 +2149,7 @@ function Clients({
         >
           <option value="all">Todos los tipos</option>
           <option value="residential">Particular</option>
-          <option value="community">Comunitat</option>
+          <option value="community">Comunidad</option>
           <option value="hotel">Hotel</option>
           <option value="business">Empresa</option>
         </select>

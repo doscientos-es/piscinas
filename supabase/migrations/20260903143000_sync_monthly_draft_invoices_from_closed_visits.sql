@@ -77,7 +77,7 @@ begin
   select
     v_invoice_id,
     contract.id,
-    'Manteniment piscina · ' || installation.name || ' · ' || contract.visits_per_week || ' visita/es per setmana',
+    'Mantenimiento piscina · ' || installation.name || ' · ' || contract.visits_per_week || ' visita(s) por semana',
     1,
     contract.monthly_fee,
     21,
@@ -104,7 +104,7 @@ begin
   select
     v_invoice_id,
     completed_visit.id,
-    'Manteniment setmana ' || completed_visit.week_number || ' · ' ||
+    'Mantenimiento semana ' || completed_visit.week_number || ' · ' ||
       to_char(completed_visit.completed_at at time zone 'Europe/Madrid', 'DD/MM/YYYY HH24:MI'),
     1,
     0,
